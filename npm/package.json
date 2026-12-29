@@ -1,19 +1,19 @@
 {
-  "name": "deskbridge",
-  "version": "1.7.0",
-  "description": "One-command installer for DeskBridge - share one monitor, keyboard, mouse and clipboard between macOS and Windows over LAN.",
+  "name": "novalink",
+  "version": "1.9.6",
+  "description": "One-command installer for NovaLink - share one monitor, keyboard, mouse and clipboard between macOS and Windows over LAN.",
   "license": "MIT",
   "author": "Gong Chenyu",
-  "homepage": "https://github.com/Totechnology/DeskBridge#readme",
+  "homepage": "https://github.com/Totechnology/NovaLink#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Totechnology/DeskBridge.git"
+    "url": "git+https://github.com/Totechnology/NovaLink.git"
   },
   "bugs": {
-    "url": "https://github.com/Totechnology/DeskBridge/issues"
+    "url": "https://github.com/Totechnology/NovaLink/issues"
   },
   "bin": {
-    "deskbridge": "bin/deskbridge.js"
+    "novalink": "bin/novalink.js"
   },
   "files": [
     "bin/",
@@ -24,7 +24,7 @@
     "node": ">=18"
   },
   "keywords": [
-    "deskbridge",
+    "novalink",
     "kvm",
     "clipboard",
     "file-transfer",
